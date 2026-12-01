@@ -9,6 +9,9 @@
 [<img src="https://f-droid.org/badge/get-it-on.png"
     alt="Get it on F-Droid"
     height="80">](https://f-droid.org/packages/io.github.vipaol.mobapp.game)
+[<img src="https://flathub.org/api/badge?locale=en&size=padded"
+    alt="Get it on Flathub"
+    height="80">](https://flathub.org/apps/io.github.vipaol.mobapp-game)
 
 [GitHub Releases](https://github.com/vipaoL/mobapp-game/releases)
 ## Development builds
