@@ -72,6 +72,7 @@ public class MobappGameDesktopMain extends MobappDesktopMain {
                 elements = new Element[0];
             }
 
+            System.setProperty("java.awt.headless", "true");
             BufferedImage image = new BufferedImage(size, size, BufferedImage.TYPE_INT_ARGB);
             Graphics2D g2d = image.createGraphics();
             g2d.setClip(0, 0, size, size);
