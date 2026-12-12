@@ -96,7 +96,7 @@ public class MobappGameDesktopMain extends MobappDesktopMain {
 
             ImageIO.write(image, "png", outputFile);
             System.exit(0);
-        } catch (Exception ex) {
+        } catch (Throwable ex) {
             Logger.logErr("Failed to generate thumbnail:");
             Logger.log(ex);
             System.exit(1);
